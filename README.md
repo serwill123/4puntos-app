@@ -1,14 +1,14 @@
-# 4 Puntos
+# 4puntos
 
 **Un club de comercios: compras en una tienda del pueblo, sumas puntos y los gastas en otra.**
 
 [Descargar en la App Store](https://apps.apple.com/es/app/4puntos/id6825991981) · [www.4puntos.es](https://www.4puntos.es)
 
-![La app 4 Puntos: los puntos, la ruleta de premios y las tarjetas de sellos](fotos/portada.jpg)
+![La app 4puntos: los puntos, la ruleta de premios y las tarjetas de sellos](fotos/portada.jpg)
 
 ## De qué va
 
-En los pueblos cada tienda pelea sola. 4 Puntos las junta: el cliente lleva una sola tarjeta, le vale en todas y tiene un motivo para entrar en la de al lado.
+En los pueblos cada tienda pelea sola. 4puntos las junta: el cliente lleva una sola tarjeta, le vale en todas y tiene un motivo para entrar en la de al lado.
 
 Empezó en diciembre de 2026 en San Martín del Rey Aurelio (Asturias), con 21 comercios.
 
@@ -31,7 +31,7 @@ Empezó en diciembre de 2026 en San Martín del Rey Aurelio (Asturias), con 21 c
 
 ## Quién lo hace
 
-Yo, [Sergio](https://github.com/serwill123), casi entera: las decisiones de diseño y de cómo se usa, el servidor y las pantallas. Con la ayuda del equipo de 4 Puntos SL.
+Yo, [Sergio](https://github.com/serwill123), casi entera: las decisiones de diseño y de cómo se usa, el servidor y las pantallas. Con la ayuda del equipo de 4puntos.
 
 ---
 
